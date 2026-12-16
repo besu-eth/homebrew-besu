@@ -1,9 +1,9 @@
 class Besu < Formula
-  desc "besu ethereum client"
+  desc "hyperledger besu ethereum client"
   homepage "https://github.com/hyperledger/besu"
-  url "https://github.com/hyperledger/besu/releases/download/26.11.1/besu-26.11.1.zip"
+  url "https://github.com/hyperledger/besu/releases/download/26.11.2/besu-26.11.2.zip"
   # update with: ./updateBesu.sh <new-version>
-  sha256 "c441f36c714dec1e9d7923f5a2c40621725c0f39d73d6eec54ce56f49848e4d8"
+  sha256 "52476abec0d4c3c6421262d6d6c7b9df038bcaeb46b40456e0a85ac182ce8efd"
 
   depends_on "openjdk" => "21+"
 
